@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>FLEX</title>
+    <link rel="icon" href="images/favicon-32x32.png">
+</head>
+<style>
+    .container{
+        display: flex;
+        width: 50%;
+        height: 400px;
+        text-align: center;
+        margin:100px auto;
+        overflow: hidden;
+        border-radius: 6px;
+        color: white;
+        font-size: 15px;
+    }   
+    .sedans{
+        background-color:  hsl(31, 77%, 52%);
+        flex:1;
+        padding: 20px;
+    }
+    .SUVs{
+        background-color:  hsl(184, 100%, 22%);
+        flex:1;
+        padding: 20px;
+    }
+    .Luxury{
+        background-color:  hsl(179, 100%, 13%);
+        flex:1;
+        padding: 20px;
+    }
+    .button{
+        border-radius: 20px;
+        color:  hsl(31, 77%, 52%);
+    }
+    .container img{
+     display: block;
+     margin-right: auto;
+    }
+    .bsedans{
+        border-radius: 20px;
+        color:  hsl(31, 77%, 52%);
+        border: solid  hsl(31, 77%, 52%);
+        height: 50px;
+        width: 100px;
+    }
+    .bSUV{
+        border-radius: 20px;
+        height: 50px;
+        width: 100px;
+        color:  hsl(184, 100%, 22%);
+        border: solid  hsl(184, 100%, 22%);
+    }
+    .bluxury{
+        border-radius: 20px;
+        height: 50px;
+        width:100px ;
+        color:  hsl(179, 100%, 13%);
+        border: solid  hsl(179, 100%, 13%);
+    }
+    h1{
+        text-align: left;
+    }
+    p{
+        text-align: justify;
+    }
+</style>
+<body>
+  <div class="container">
+     <div class="sedans">
+        <img src="images/icon-sedans.svg" alt="" >
+        <h2>SEDANS</h2><br>
+        <P>Choose a Sedan for its affordability and excellent fuel economy.
+            Ideal for cruiding in the city or next road trip.
+        </P><br><br><br><br>
+        <button class="bsedans">Learn More</button>
+     </div>
+     <div class="SUVs">
+        <img src="images/icon-suvs.svg" alt="">
+        <h2>SUVS</h2><br>
+        <p>Take an SUV for its spacious interior, power and versatility.
+            Perfect for your next family vacation and off-road adventures.
+        </p><br><br><br><br><br>
+        <button class="bSUV">Learn More</button>
+     </div>
+     <div class="Luxury"><br>
+        <img src="images/icon-luxury.svg" alt="">
+       <h2>LUXURY</h2><br>
+       <p>Cruise in the best car brands without the bloated prices.
+        Enjoy the enhanced comfort of a luxury rental and arrive in style.
+       </p><br><br><br><br>
+       <button class="bluxury">Learn More</button>
+     </div>
+  </div>  
+</body>
+</html>
